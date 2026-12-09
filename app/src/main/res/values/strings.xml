@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Astana Sights</string>
+    <string name="adress">street</string>
+    <string name="fast_food">fast food</string>
+    <string name="horse_meat">horse meat</string>
+    <string name="horse_eaten">These horses are going to get eaten, no matter what.</string>
+    <string name="information">Your information could go here</string>
+
+    <plurals name="count_caption">
+        <item quantity="one">1 Guest</item>
+        <item quantity="other">%1$d Guests</item>
+    </plurals>
+</resources>
+
