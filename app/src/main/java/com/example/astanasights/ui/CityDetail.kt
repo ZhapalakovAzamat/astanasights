@@ -33,7 +33,6 @@ import com.example.astanasights.R
 import com.example.astanasights.model.City
 import com.example.astanasights.ui.theme.AstanaSightsTheme
 
-
 @Composable
 fun CityDetail(
     selectedCity: City,
