@@ -15,10 +15,10 @@
       </SelectionState>
       <SelectionState runConfigName="CityListItemPreview">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-08T19:16:06.473562075Z">
+        <DropdownSelection timestamp="2026-12-11T18:43:57.443006562Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=/home/azamat/.android/avd/Pixel_7.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=/home/azamat/.android/avd/Pixel_Tablet.avd" />
             </handle>
           </Target>
         </DropdownSelection>
